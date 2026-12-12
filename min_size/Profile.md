@@ -3,23 +3,23 @@
 | Benchmark name         | #Gates | Depth |
 | ---------------------- | ------ | ------|
 | Adder                  | 384    | 129   |
-| Barrel shifter         | 1906   | 15    |
-| Divisor                | 12368  | 2251  |
+| Barrel shifter         | 1792   | 14    |
+| Divisor                | 12314  | 2300  |
 | Hypotenuse             | 115539 | 9129  |
-| Log2                   | 22008  | 184   |
-| Max                    | 1939   | 172   |
-| Multiplier             | 17112  | 137   |
-| Sine                   | 3869   | 124   |
-| Square-root            | 12247  | 2156  |
+| Log2                   | 21804  | 242   |
+| Max                    | 1533   | 260   |
+| Multiplier             | 17105  | 202   |
+| Sine                   | 3726   | 156   |
+| Square-root            | 12183  | 2256  |
 | Square                 | 8089   | 126   |
-| Round-robin arbiter    | 892    | 108   |
-| Alu control unit       | 374    | 16    |
-| Coding-cavlc           | 60     | 8     |
+| Round-robin arbiter    | 637    | 256   |
+| Alu control unit       | 46     | 18    |
+| Coding-cavlc           | 197    | 41    |
 | Decoder                | 304    | 3     |
-| i2c controller         | 636    | 16    |
-| int to float converter | 115    | 9     |
-| Memory controller      | 6886   | 26    |
-| Priority encoder       | 337    | 23    |
-| Lookahead XY router    | 97     | 13    |
-| Voter                  | 3894   | 32    |
-| **Total**              | 208956 | 14677 |
+| i2c controller         | 558    | 23    |
+| int to float converter | 70     | 26    |
+| Memory controller      | 6502   | 69    |
+| Priority encoder       | 272    | 69    |
+| Lookahead XY router    | 73     | 17    |
+| Voter                  | 2973   | 25    |
+| **Total**              | 206101 | 15361 |
