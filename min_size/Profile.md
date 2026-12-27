@@ -21,5 +21,5 @@
 | Memory controller      | 6601   | 30    |
 | Priority encoder       | 315    | 31    |
 | Lookahead XY router    | 97     | 13    |
-| Voter                  | 3697   | 41    |
-| **Total**              | 207530 | 14986 |
+| Voter                  | 2964   | 25    |
+| **Total**              | 206797 | 14970 |
