@@ -4,22 +4,22 @@
 | ---------------------- | ------ | ------|
 | Adder                  | 384    | 129   |
 | Barrel shifter         | 1904   | 15    |
-| Divisor                | 12320  | 2328  |
-| Hypotenuse             | 115364 | 9129  |
-| Log2                   | 21809  | 196   |
+| Divisor                | 10334  | 2268  |
+| Hypotenuse             | 83912  | 8775  |
+| Log2                   | 19233  | 181   |
 | Max                    | 1884   | 194   |
-| Multiplier             | 17110  | 139   |
-| Sine                   | 3727   | 154   |
-| Square-root            | 12210  | 2229  |
-| Square                 | 8060   | 126   |
+| Multiplier             | 11598  | 134   |
+| Sine                   | 3581   | 226   |
+| Square-root            | 10333  | 2206  |
+| Square                 | 6412   | 131   |
 | Round-robin arbiter    | 666    | 167   |
 | Alu control unit       | 58     | 9     |
 | Coding-cavlc           | 320    | 20    |
 | Decoder                | 304    | 3     |
 | i2c controller         | 598    | 21    |
 | int to float converter | 102    | 12    |
-| Memory controller      | 6601   | 30    |
+| Memory controller      | 6364   | 26    |
 | Priority encoder       | 315    | 31    |
 | Lookahead XY router    | 97     | 13    |
 | Voter                  | 3697   | 41    |
-| **Total**              | 207530 | 14986 |
+| **Total**              | 162096 | 14602 |
